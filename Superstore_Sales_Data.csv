@@ -1,0 +1,801 @@
+Order_ID,Order_Date,Region,Segment,Category,Sub_Category,Quantity,Discount,Sales,Profit
+ORD-20240001,2024-04-12,Central,Consumer,Office Supplies,Appliances,1,0.1,66.58,12.06
+ORD-20240002,2025-03-11,West,Corporate,Furniture,Chairs,3,0.0,889.19,159.79
+ORD-20240003,2024-09-27,West,Corporate,Office Supplies,Storage,8,0.0,804.36,161.22
+ORD-20240004,2024-04-16,West,Consumer,Office Supplies,Appliances,5,0.0,274.3,68.94
+ORD-20240005,2024-03-12,West,Consumer,Technology,Accessories,2,0.0,306.77,74.76
+ORD-20240006,2025-12-01,West,Home Office,Furniture,Tables,1,0.4,109.1,-30.55
+ORD-20240007,2024-01-21,South,Corporate,Office Supplies,Appliances,8,0.1,525.51,65.93
+ORD-20240008,2025-09-06,West,Corporate,Office Supplies,Storage,7,0.1,482.06,37.9
+ORD-20240009,2024-05-01,East,Consumer,Technology,Accessories,9,0.0,4502.89,1180.27
+ORD-20240010,2025-04-11,West,Home Office,Technology,Accessories,4,0.0,1400.65,365.96
+ORD-20240011,2024-08-02,West,Corporate,Office Supplies,Paper,2,0.1,148.51,18.84
+ORD-20240012,2024-11-26,Central,Corporate,Furniture,Furnishings,8,0.1,2010.45,279.95
+ORD-20240013,2025-04-03,West,Consumer,Office Supplies,Appliances,7,0.2,411.13,21.95
+ORD-20240014,2024-03-28,East,Corporate,Office Supplies,Binders,9,0.2,744.48,89.16
+ORD-20240015,2025-01-07,Central,Consumer,Furniture,Chairs,6,0.0,2236.91,404.37
+ORD-20240016,2024-04-09,East,Home Office,Office Supplies,Appliances,3,0.0,50.21,24.72
+ORD-20240017,2025-10-25,East,Consumer,Technology,Machines,8,0.0,4333.03,788.8
+ORD-20240018,2024-05-10,East,Home Office,Office Supplies,Storage,2,0.1,47.09,11.59
+ORD-20240019,2025-10-23,East,Home Office,Office Supplies,Art,6,0.2,78.01,10.5
+ORD-20240020,2024-11-04,West,Home Office,Office Supplies,Storage,4,0.1,183.98,26.73
+ORD-20240021,2024-12-09,Central,Corporate,Office Supplies,Storage,1,0.4,24.11,3.26
+ORD-20240022,2025-05-06,East,Consumer,Office Supplies,Storage,3,0.0,274.81,37.27
+ORD-20240023,2025-02-17,South,Consumer,Technology,Machines,7,0.3,1992.81,-142.84
+ORD-20240024,2025-01-20,West,Corporate,Office Supplies,Binders,5,0.1,557.91,116.87
+ORD-20240025,2024-07-10,East,Corporate,Office Supplies,Art,8,0.0,235.91,66.69
+ORD-20240026,2024-10-03,East,Corporate,Office Supplies,Storage,5,0.3,411.19,-14.83
+ORD-20240027,2024-06-09,East,Consumer,Furniture,Tables,8,0.3,1582.51,-276.06
+ORD-20240028,2025-04-04,Central,Consumer,Office Supplies,Appliances,9,0.3,410.36,-8.56
+ORD-20240029,2024-11-09,East,Consumer,Office Supplies,Storage,5,0.0,157.59,27.73
+ORD-20240030,2024-01-22,East,Consumer,Furniture,Bookcases,9,0.0,3487.23,426.08
+ORD-20240031,2024-09-09,East,Consumer,Office Supplies,Paper,9,0.3,770.22,37.62
+ORD-20240032,2025-07-14,West,Home Office,Office Supplies,Storage,6,0.0,197.58,17.24
+ORD-20240033,2025-04-19,West,Corporate,Furniture,Furnishings,6,0.0,941.06,210.6
+ORD-20240034,2024-02-28,East,Consumer,Furniture,Furnishings,8,0.1,2022.95,273.21
+ORD-20240035,2025-05-25,East,Corporate,Technology,Machines,1,0.0,100.83,12.45
+ORD-20240036,2025-11-12,East,Consumer,Office Supplies,Paper,2,0.2,119.38,18.76
+ORD-20240037,2025-04-20,South,Home Office,Technology,Copiers,3,0.0,1341.24,476.92
+ORD-20240038,2025-11-30,West,Consumer,Technology,Machines,8,0.2,891.79,19.09
+ORD-20240039,2024-07-08,East,Corporate,Technology,Phones,3,0.1,590.24,93.36
+ORD-20240040,2025-11-17,West,Consumer,Furniture,Chairs,7,0.0,3180.71,574.55
+ORD-20240041,2025-07-16,South,Consumer,Technology,Machines,3,0.0,1237.0,212.73
+ORD-20240042,2025-07-20,West,Home Office,Furniture,Bookcases,5,0.1,1080.64,31.29
+ORD-20240043,2024-08-31,West,Home Office,Furniture,Furnishings,8,0.1,793.91,107.02
+ORD-20240044,2025-05-19,West,Consumer,Technology,Accessories,8,0.0,3826.74,997.62
+ORD-20240045,2024-05-10,South,Home Office,Technology,Accessories,2,0.0,470.43,109.28
+ORD-20240046,2025-04-29,East,Corporate,Office Supplies,Binders,5,0.0,57.15,20.42
+ORD-20240047,2025-10-08,East,Corporate,Office Supplies,Storage,9,0.1,601.47,66.58
+ORD-20240048,2024-01-21,West,Corporate,Office Supplies,Paper,3,0.2,52.19,16.97
+ORD-20240049,2024-06-15,West,Consumer,Technology,Machines,1,0.1,442.15,40.98
+ORD-20240050,2024-09-30,East,Consumer,Office Supplies,Appliances,4,0.2,99.4,9.41
+ORD-20240051,2025-01-22,East,Consumer,Office Supplies,Storage,2,0.0,47.72,9.26
+ORD-20240052,2025-08-23,East,Consumer,Office Supplies,Paper,2,0.1,205.06,62.36
+ORD-20240053,2024-11-11,West,Consumer,Technology,Accessories,1,0.3,110.59,-10.0
+ORD-20240054,2024-01-14,Central,Corporate,Furniture,Furnishings,1,0.3,244.91,-10.38
+ORD-20240055,2024-08-29,South,Corporate,Office Supplies,Binders,9,0.0,1194.55,337.91
+ORD-20240056,2024-12-11,East,Consumer,Technology,Phones,5,0.0,2483.42,597.68
+ORD-20240057,2025-07-18,South,Consumer,Technology,Machines,4,0.0,2245.57,392.96
+ORD-20240058,2024-12-05,South,Corporate,Technology,Accessories,7,0.1,1956.51,346.4
+ORD-20240059,2024-04-01,Central,Consumer,Office Supplies,Art,2,0.2,124.19,8.19
+ORD-20240060,2025-01-01,West,Home Office,Furniture,Tables,2,0.4,567.83,-139.67
+ORD-20240061,2025-03-30,West,Consumer,Office Supplies,Art,5,0.1,325.67,48.31
+ORD-20240062,2025-03-03,East,Corporate,Technology,Machines,1,0.0,142.97,13.56
+ORD-20240063,2025-05-23,Central,Corporate,Technology,Copiers,1,0.0,598.89,207.65
+ORD-20240064,2024-02-04,South,Corporate,Technology,Machines,6,0.2,3071.66,23.65
+ORD-20240065,2024-07-24,South,Corporate,Office Supplies,Appliances,4,0.3,112.33,5.41
+ORD-20240066,2024-03-21,West,Consumer,Furniture,Tables,9,0.4,766.98,-186.45
+ORD-20240067,2025-07-15,Central,Consumer,Furniture,Chairs,9,0.5,2106.95,-519.19
+ORD-20240068,2025-01-22,West,Home Office,Office Supplies,Binders,6,0.3,382.12,0.16
+ORD-20240069,2024-01-02,East,Consumer,Technology,Copiers,9,0.0,2726.7,949.51
+ORD-20240070,2025-01-24,Central,Corporate,Office Supplies,Paper,5,0.1,475.1,111.4
+ORD-20240071,2025-07-19,West,Corporate,Technology,Accessories,2,0.0,252.39,61.48
+ORD-20240072,2024-04-15,East,Corporate,Office Supplies,Appliances,3,0.1,149.08,21.92
+ORD-20240073,2025-04-21,Central,Corporate,Office Supplies,Appliances,8,0.0,335.1,70.01
+ORD-20240074,2025-12-03,Central,Corporate,Technology,Phones,6,0.4,676.28,-75.23
+ORD-20240075,2025-02-05,West,Home Office,Office Supplies,Binders,5,0.0,533.28,152.66
+ORD-20240076,2025-12-30,West,Consumer,Furniture,Bookcases,1,0.0,306.33,39.96
+ORD-20240077,2025-07-09,East,Corporate,Furniture,Furnishings,6,0.0,1108.03,253.26
+ORD-20240078,2024-06-10,South,Consumer,Furniture,Bookcases,4,0.2,436.64,-23.72
+ORD-20240079,2024-07-20,Central,Corporate,Office Supplies,Binders,6,0.3,230.85,1.3
+ORD-20240080,2024-09-26,West,Consumer,Office Supplies,Appliances,3,0.0,128.48,31.28
+ORD-20240081,2024-09-27,South,Consumer,Technology,Accessories,9,0.2,1247.51,104.11
+ORD-20240082,2025-03-31,West,Consumer,Technology,Accessories,3,0.0,1865.98,490.82
+ORD-20240083,2025-04-06,South,Home Office,Furniture,Chairs,4,0.0,939.77,168.79
+ORD-20240084,2025-12-27,West,Consumer,Office Supplies,Paper,9,0.1,833.82,197.89
+ORD-20240085,2024-09-08,South,Consumer,Furniture,Bookcases,1,0.0,100.11,25.03
+ORD-20240086,2025-12-02,West,Consumer,Technology,Phones,3,0.0,557.13,113.86
+ORD-20240087,2024-10-22,West,Corporate,Technology,Machines,4,0.0,1593.18,290.33
+ORD-20240088,2025-12-25,Central,Consumer,Furniture,Tables,1,0.0,65.11,-2.75
+ORD-20240089,2025-12-20,South,Corporate,Furniture,Tables,9,0.4,2367.65,-615.78
+ORD-20240090,2024-12-03,West,Corporate,Technology,Phones,6,0.1,2334.68,357.31
+ORD-20240091,2024-02-22,East,Corporate,Office Supplies,Paper,1,0.0,124.73,36.14
+ORD-20240092,2024-08-04,East,Corporate,Furniture,Tables,2,0.0,842.87,76.03
+ORD-20240093,2024-07-06,West,Home Office,Office Supplies,Storage,9,0.0,1185.37,251.57
+ORD-20240094,2025-01-14,Central,Corporate,Office Supplies,Paper,7,0.3,469.94,33.41
+ORD-20240095,2025-05-07,East,Consumer,Office Supplies,Paper,2,0.0,35.69,3.17
+ORD-20240096,2024-02-10,West,Consumer,Office Supplies,Storage,3,0.3,83.37,-8.82
+ORD-20240097,2024-06-05,West,Consumer,Office Supplies,Storage,6,0.0,83.91,25.51
+ORD-20240098,2024-01-15,South,Corporate,Office Supplies,Appliances,4,0.1,272.27,35.87
+ORD-20240099,2024-03-05,East,Corporate,Furniture,Chairs,4,0.3,1244.06,-106.37
+ORD-20240100,2025-06-04,West,Corporate,Office Supplies,Appliances,8,0.0,949.44,204.29
+ORD-20240101,2024-12-09,South,Consumer,Office Supplies,Art,2,0.2,53.64,-8.91
+ORD-20240102,2024-05-08,Central,Consumer,Office Supplies,Binders,1,0.5,30.42,-4.81
+ORD-20240103,2025-10-09,West,Corporate,Technology,Phones,8,0.0,2448.77,591.17
+ORD-20240104,2025-04-16,East,Consumer,Furniture,Furnishings,9,0.0,2246.31,491.79
+ORD-20240105,2024-03-03,West,Consumer,Office Supplies,Binders,9,0.2,638.78,82.22
+ORD-20240106,2024-05-18,South,Corporate,Office Supplies,Art,4,0.0,180.27,46.49
+ORD-20240107,2025-05-13,West,Corporate,Furniture,Furnishings,3,0.3,543.83,-18.4
+ORD-20240108,2025-08-15,East,Consumer,Technology,Accessories,2,0.3,369.86,-14.14
+ORD-20240109,2025-01-26,East,Corporate,Office Supplies,Storage,4,0.0,105.39,15.22
+ORD-20240110,2025-11-05,Central,Consumer,Technology,Machines,5,0.1,2830.98,272.99
+ORD-20240111,2025-02-22,East,Consumer,Office Supplies,Paper,2,0.2,144.51,18.09
+ORD-20240112,2024-10-15,Central,Consumer,Office Supplies,Art,5,0.3,338.47,-1.15
+ORD-20240113,2025-01-13,South,Consumer,Furniture,Tables,9,0.5,1985.55,-687.69
+ORD-20240114,2025-05-04,South,Consumer,Technology,Machines,4,0.2,1473.69,16.39
+ORD-20240115,2024-08-18,West,Home Office,Office Supplies,Binders,1,0.2,20.5,-7.97
+ORD-20240116,2024-02-10,East,Corporate,Office Supplies,Art,1,0.0,67.77,3.79
+ORD-20240117,2024-01-28,Central,Corporate,Office Supplies,Paper,5,0.2,488.93,69.71
+ORD-20240118,2024-05-14,West,Corporate,Furniture,Furnishings,4,0.2,1047.93,52.24
+ORD-20240119,2024-07-19,Central,Corporate,Office Supplies,Paper,5,0.0,177.26,62.79
+ORD-20240120,2024-02-02,East,Consumer,Technology,Machines,6,0.0,1145.39,208.42
+ORD-20240121,2024-02-17,West,Consumer,Office Supplies,Appliances,3,0.0,256.56,50.71
+ORD-20240122,2025-05-17,West,Consumer,Office Supplies,Paper,7,0.1,493.11,128.35
+ORD-20240123,2025-02-10,West,Home Office,Technology,Accessories,4,0.2,1137.99,97.79
+ORD-20240124,2025-07-27,West,Corporate,Office Supplies,Storage,5,0.0,624.73,125.46
+ORD-20240125,2025-12-28,West,Consumer,Technology,Accessories,8,0.1,3735.85,646.92
+ORD-20240126,2024-04-08,East,Corporate,Office Supplies,Art,2,0.0,219.33,46.37
+ORD-20240127,2025-11-14,West,Corporate,Furniture,Chairs,2,0.1,482.53,41.46
+ORD-20240128,2025-12-26,East,Consumer,Technology,Machines,9,0.3,2287.89,-179.09
+ORD-20240129,2025-06-30,Central,Consumer,Technology,Phones,7,0.0,3450.82,836.54
+ORD-20240130,2025-09-04,South,Corporate,Office Supplies,Paper,4,0.2,67.63,5.99
+ORD-20240131,2025-04-06,East,Consumer,Technology,Copiers,7,0.1,753.3,201.49
+ORD-20240132,2025-10-04,Central,Consumer,Office Supplies,Paper,3,0.0,104.23,20.91
+ORD-20240133,2024-01-05,East,Corporate,Furniture,Tables,4,0.3,242.1,-50.29
+ORD-20240134,2024-08-05,East,Home Office,Furniture,Tables,1,0.5,96.19,-28.15
+ORD-20240135,2025-05-17,West,Consumer,Furniture,Tables,8,0.3,385.34,-73.46
+ORD-20240136,2025-02-01,Central,Consumer,Office Supplies,Art,7,0.3,599.81,3.32
+ORD-20240137,2025-01-27,Central,Consumer,Furniture,Furnishings,1,0.1,144.03,7.15
+ORD-20240138,2024-07-25,West,Consumer,Technology,Phones,7,0.2,3456.1,232.4
+ORD-20240139,2024-01-15,East,Home Office,Technology,Accessories,5,0.1,1363.02,245.62
+ORD-20240140,2025-07-07,South,Home Office,Office Supplies,Paper,7,0.0,347.26,92.77
+ORD-20240141,2025-04-05,West,Consumer,Furniture,Tables,4,0.5,624.28,-221.15
+ORD-20240142,2025-11-21,East,Corporate,Furniture,Bookcases,6,0.0,2549.44,326.97
+ORD-20240143,2025-07-28,Central,Consumer,Office Supplies,Binders,5,0.0,66.78,19.15
+ORD-20240144,2024-08-28,West,Corporate,Office Supplies,Art,2,0.2,73.77,10.14
+ORD-20240145,2025-07-17,Central,Corporate,Technology,Machines,3,0.3,630.59,-51.8
+ORD-20240146,2024-04-05,West,Corporate,Furniture,Tables,9,0.0,2244.14,174.72
+ORD-20240147,2025-04-29,West,Consumer,Technology,Copiers,1,0.3,259.26,28.13
+ORD-20240148,2025-02-10,Central,Home Office,Furniture,Furnishings,2,0.4,141.02,-7.4
+ORD-20240149,2024-08-18,East,Corporate,Furniture,Chairs,6,0.1,2290.23,212.96
+ORD-20240150,2025-10-16,East,Corporate,Technology,Machines,8,0.0,3081.01,533.85
+ORD-20240151,2024-06-19,Central,Consumer,Technology,Accessories,5,0.2,2507.83,226.66
+ORD-20240152,2025-06-24,West,Consumer,Furniture,Furnishings,4,0.0,1761.8,379.81
+ORD-20240153,2024-02-05,East,Consumer,Office Supplies,Storage,6,0.3,256.25,-10.37
+ORD-20240154,2025-06-08,West,Home Office,Office Supplies,Appliances,8,0.1,503.94,69.37
+ORD-20240155,2024-06-08,East,Consumer,Office Supplies,Storage,1,0.1,16.8,5.61
+ORD-20240156,2025-11-29,West,Consumer,Furniture,Chairs,7,0.0,2626.28,467.31
+ORD-20240157,2024-08-30,West,Corporate,Technology,Copiers,8,0.0,2250.83,797.39
+ORD-20240158,2024-03-26,East,Consumer,Office Supplies,Art,5,0.2,383.36,25.41
+ORD-20240159,2025-07-31,West,Corporate,Technology,Accessories,1,0.2,198.72,6.51
+ORD-20240160,2025-11-12,West,Consumer,Technology,Phones,9,0.1,3620.91,573.25
+ORD-20240161,2025-07-10,East,Consumer,Technology,Accessories,8,0.0,1159.64,301.83
+ORD-20240162,2025-07-27,West,Consumer,Office Supplies,Paper,8,0.0,702.47,231.43
+ORD-20240163,2025-10-07,East,Corporate,Furniture,Tables,6,0.5,541.4,-187.15
+ORD-20240164,2024-01-28,West,Home Office,Technology,Phones,7,0.0,4068.28,992.73
+ORD-20240165,2025-09-11,Central,Consumer,Furniture,Chairs,8,0.3,2179.54,-154.47
+ORD-20240166,2025-07-09,West,Consumer,Technology,Copiers,5,0.2,1975.23,349.15
+ORD-20240167,2024-12-05,West,Consumer,Technology,Machines,6,0.1,2101.01,184.4
+ORD-20240168,2024-11-26,West,Corporate,Office Supplies,Appliances,9,0.0,980.51,216.34
+ORD-20240169,2025-10-01,Central,Corporate,Furniture,Furnishings,3,0.0,1489.19,337.93
+ORD-20240170,2025-05-20,Central,Home Office,Technology,Accessories,2,0.4,339.08,-30.51
+ORD-20240171,2024-12-13,Central,Consumer,Office Supplies,Paper,1,0.3,8.0,6.71
+ORD-20240172,2025-04-17,South,Consumer,Office Supplies,Storage,4,0.2,332.38,18.95
+ORD-20240173,2024-08-18,Central,Consumer,Office Supplies,Appliances,7,0.3,51.05,7.55
+ORD-20240174,2024-07-08,South,Corporate,Technology,Machines,3,0.1,315.81,25.42
+ORD-20240175,2024-08-12,West,Consumer,Office Supplies,Art,2,0.0,176.56,52.86
+ORD-20240176,2025-01-19,East,Corporate,Technology,Copiers,6,0.2,958.13,161.1
+ORD-20240177,2025-01-11,West,Consumer,Furniture,Chairs,7,0.0,1146.44,212.54
+ORD-20240178,2024-10-09,East,Corporate,Technology,Phones,6,0.1,3482.69,546.87
+ORD-20240179,2025-09-24,East,Consumer,Office Supplies,Paper,2,0.1,56.68,26.82
+ORD-20240180,2025-09-19,West,Home Office,Office Supplies,Storage,3,0.2,158.05,18.13
+ORD-20240181,2024-09-15,East,Consumer,Office Supplies,Appliances,5,0.1,458.02,62.63
+ORD-20240182,2024-12-24,West,Corporate,Technology,Phones,9,0.1,4117.1,639.32
+ORD-20240183,2025-12-10,West,Consumer,Office Supplies,Art,7,0.3,206.33,-7.75
+ORD-20240184,2025-03-31,South,Consumer,Office Supplies,Paper,9,0.0,660.46,203.96
+ORD-20240185,2025-02-14,East,Consumer,Technology,Accessories,2,0.0,628.65,165.43
+ORD-20240186,2025-10-10,West,Consumer,Office Supplies,Appliances,9,0.3,467.98,-15.68
+ORD-20240187,2024-11-13,West,Corporate,Technology,Machines,3,0.3,537.51,-46.9
+ORD-20240188,2025-11-07,East,Consumer,Office Supplies,Binders,2,0.2,100.03,9.69
+ORD-20240189,2024-08-12,East,Consumer,Office Supplies,Binders,6,0.2,576.48,66.65
+ORD-20240190,2024-08-21,East,Consumer,Technology,Accessories,7,0.0,2736.27,704.36
+ORD-20240191,2025-11-14,East,Home Office,Furniture,Furnishings,3,0.0,1217.89,262.26
+ORD-20240192,2025-10-25,Central,Consumer,Furniture,Tables,8,0.4,2141.98,-561.0
+ORD-20240193,2025-01-08,South,Corporate,Office Supplies,Storage,1,0.0,13.53,9.77
+ORD-20240194,2025-11-02,Central,Consumer,Furniture,Furnishings,7,0.2,2361.66,117.46
+ORD-20240195,2025-08-30,West,Consumer,Office Supplies,Storage,8,0.2,302.9,24.07
+ORD-20240196,2025-04-16,West,Corporate,Office Supplies,Paper,2,0.2,81.89,20.92
+ORD-20240197,2024-08-20,West,Corporate,Office Supplies,Paper,1,0.0,14.34,10.84
+ORD-20240198,2025-11-22,Central,Consumer,Furniture,Tables,9,0.2,2977.82,-263.46
+ORD-20240199,2024-04-22,South,Corporate,Office Supplies,Appliances,2,0.2,50.52,-6.99
+ORD-20240200,2025-05-11,West,Consumer,Technology,Phones,4,0.0,2349.79,561.91
+ORD-20240201,2025-03-17,East,Consumer,Office Supplies,Appliances,6,0.1,433.64,56.11
+ORD-20240202,2025-07-17,West,Consumer,Office Supplies,Art,6,0.0,706.03,160.87
+ORD-20240203,2024-09-24,West,Consumer,Technology,Phones,1,0.0,216.73,46.71
+ORD-20240204,2025-05-24,East,Corporate,Office Supplies,Binders,1,0.2,95.51,-5.73
+ORD-20240205,2025-01-20,West,Corporate,Office Supplies,Storage,2,0.1,94.07,7.6
+ORD-20240206,2025-01-21,Central,Corporate,Office Supplies,Storage,6,0.0,341.09,72.41
+ORD-20240207,2024-04-22,Central,Home Office,Office Supplies,Appliances,1,0.4,65.75,-17.59
+ORD-20240208,2025-09-04,West,Consumer,Office Supplies,Storage,2,0.0,136.23,33.92
+ORD-20240209,2025-09-16,East,Home Office,Office Supplies,Storage,4,0.0,49.36,12.98
+ORD-20240210,2024-03-21,Central,Home Office,Office Supplies,Storage,4,0.3,385.37,-26.77
+ORD-20240211,2025-11-29,Central,Consumer,Office Supplies,Art,4,0.3,68.98,-7.63
+ORD-20240212,2024-04-22,East,Consumer,Technology,Copiers,5,0.0,1247.13,437.23
+ORD-20240213,2024-01-02,West,Home Office,Office Supplies,Art,2,0.1,174.27,27.92
+ORD-20240214,2025-10-03,East,Home Office,Office Supplies,Art,2,0.1,152.16,23.76
+ORD-20240215,2024-08-07,East,Consumer,Technology,Phones,9,0.1,4847.75,756.63
+ORD-20240216,2025-07-19,South,Consumer,Furniture,Furnishings,9,0.0,1889.63,437.22
+ORD-20240217,2024-08-12,Central,Corporate,Technology,Phones,3,0.2,516.81,34.21
+ORD-20240218,2025-01-19,West,Consumer,Furniture,Tables,7,0.1,3105.21,-22.27
+ORD-20240219,2025-02-06,West,Consumer,Furniture,Tables,6,0.0,480.51,36.68
+ORD-20240220,2025-09-29,East,Consumer,Technology,Machines,1,0.0,374.45,50.86
+ORD-20240221,2024-05-09,South,Home Office,Technology,Accessories,1,0.2,218.52,23.51
+ORD-20240222,2024-02-22,West,Home Office,Technology,Accessories,1,0.0,431.73,134.1
+ORD-20240223,2025-11-14,East,Consumer,Furniture,Bookcases,3,0.3,542.35,-76.17
+ORD-20240224,2025-12-30,Central,Corporate,Office Supplies,Appliances,1,0.5,58.55,-20.99
+ORD-20240225,2025-11-02,Central,Consumer,Office Supplies,Binders,7,0.4,64.15,2.7
+ORD-20240226,2025-12-10,East,Consumer,Office Supplies,Art,8,0.0,861.23,205.67
+ORD-20240227,2025-02-19,Central,Consumer,Technology,Machines,9,0.4,2421.77,-387.04
+ORD-20240228,2024-09-03,Central,Home Office,Technology,Phones,4,0.3,1242.05,1.74
+ORD-20240229,2025-03-14,East,Consumer,Furniture,Bookcases,1,0.1,329.17,4.83
+ORD-20240230,2024-07-21,West,Corporate,Furniture,Chairs,9,0.1,3084.77,292.23
+ORD-20240231,2024-07-02,East,Corporate,Office Supplies,Storage,7,0.2,450.97,2.25
+ORD-20240232,2024-05-02,South,Home Office,Furniture,Bookcases,7,0.1,1261.9,47.89
+ORD-20240233,2025-02-04,West,Consumer,Furniture,Chairs,8,0.0,1798.43,314.87
+ORD-20240234,2024-10-20,South,Consumer,Office Supplies,Binders,2,0.1,167.04,30.85
+ORD-20240235,2024-10-06,East,Consumer,Technology,Accessories,5,0.2,1530.87,149.9
+ORD-20240236,2025-09-01,West,Consumer,Technology,Phones,8,0.1,4587.46,727.34
+ORD-20240237,2024-07-16,West,Consumer,Technology,Accessories,3,0.2,223.95,5.73
+ORD-20240238,2025-05-25,East,Consumer,Office Supplies,Appliances,3,0.1,338.83,42.9
+ORD-20240239,2024-05-23,West,Corporate,Office Supplies,Binders,4,0.5,28.04,17.0
+ORD-20240240,2025-08-31,South,Consumer,Technology,Phones,2,0.0,455.64,94.91
+ORD-20240241,2024-07-19,Central,Consumer,Technology,Accessories,7,0.0,2733.86,713.4
+ORD-20240242,2024-05-03,South,Home Office,Technology,Phones,8,0.2,1700.6,116.18
+ORD-20240243,2024-07-05,East,Consumer,Furniture,Bookcases,1,0.3,260.95,-33.16
+ORD-20240244,2024-11-21,East,Consumer,Office Supplies,Appliances,6,0.0,676.6,140.7
+ORD-20240245,2025-04-08,East,Consumer,Office Supplies,Art,6,0.0,176.06,43.91
+ORD-20240246,2024-12-14,East,Corporate,Office Supplies,Paper,8,0.1,484.99,117.1
+ORD-20240247,2025-10-21,East,Home Office,Office Supplies,Storage,2,0.1,121.77,24.25
+ORD-20240248,2025-02-06,West,Home Office,Furniture,Bookcases,1,0.0,341.69,44.06
+ORD-20240249,2024-12-11,South,Consumer,Technology,Machines,7,0.0,636.27,123.52
+ORD-20240250,2025-05-25,Central,Corporate,Office Supplies,Paper,2,0.3,74.68,12.43
+ORD-20240251,2024-05-26,West,Home Office,Furniture,Tables,8,0.0,3981.16,328.17
+ORD-20240252,2024-05-27,Central,Corporate,Technology,Phones,9,0.4,2790.1,-290.53
+ORD-20240253,2025-12-11,Central,Consumer,Office Supplies,Binders,4,0.0,251.7,64.14
+ORD-20240254,2025-05-03,Central,Consumer,Office Supplies,Appliances,3,0.1,210.42,25.94
+ORD-20240255,2025-10-01,South,Consumer,Technology,Machines,6,0.0,651.77,104.46
+ORD-20240256,2025-07-04,East,Consumer,Technology,Machines,8,0.3,1741.09,-136.68
+ORD-20240257,2024-12-03,South,Corporate,Furniture,Chairs,5,0.0,374.07,79.18
+ORD-20240258,2025-10-02,East,Consumer,Technology,Machines,4,0.0,1744.51,310.18
+ORD-20240259,2025-04-17,Central,Home Office,Office Supplies,Paper,8,0.3,267.1,11.8
+ORD-20240260,2024-05-30,West,Corporate,Technology,Accessories,9,0.0,4560.55,1198.2
+ORD-20240261,2025-02-18,Central,Corporate,Technology,Accessories,6,0.0,2897.86,760.04
+ORD-20240262,2024-10-24,Central,Consumer,Furniture,Bookcases,9,0.1,3489.43,115.19
+ORD-20240263,2025-09-02,East,Home Office,Office Supplies,Storage,8,0.0,1082.64,216.0
+ORD-20240264,2024-09-19,South,Corporate,Furniture,Bookcases,7,0.2,962.43,-32.27
+ORD-20240265,2024-05-23,Central,Home Office,Technology,Copiers,9,0.0,2249.01,792.08
+ORD-20240266,2024-12-11,East,Consumer,Technology,Phones,9,0.0,3161.71,768.44
+ORD-20240267,2025-09-15,East,Consumer,Office Supplies,Storage,9,0.1,276.88,44.81
+ORD-20240268,2025-07-25,East,Home Office,Furniture,Tables,1,0.4,246.21,-68.99
+ORD-20240269,2024-01-02,West,Corporate,Technology,Phones,2,0.3,700.2,-9.4
+ORD-20240270,2024-10-30,South,Consumer,Furniture,Chairs,3,0.2,848.21,5.76
+ORD-20240271,2024-09-10,West,Home Office,Office Supplies,Appliances,5,0.2,513.76,27.1
+ORD-20240272,2025-10-13,East,Corporate,Technology,Machines,6,0.1,1252.83,119.68
+ORD-20240273,2025-03-28,East,Corporate,Office Supplies,Paper,4,0.0,276.56,84.96
+ORD-20240274,2024-02-06,West,Consumer,Office Supplies,Appliances,9,0.0,230.64,48.05
+ORD-20240275,2024-06-08,East,Corporate,Technology,Phones,7,0.0,1948.9,469.05
+ORD-20240276,2024-01-09,East,Home Office,Office Supplies,Binders,7,0.2,624.11,69.06
+ORD-20240277,2024-08-20,South,Corporate,Furniture,Furnishings,2,0.0,650.9,144.58
+ORD-20240278,2024-04-08,West,Corporate,Office Supplies,Binders,4,0.5,161.57,-26.97
+ORD-20240279,2025-10-20,West,Corporate,Technology,Phones,7,0.1,1009.62,159.64
+ORD-20240280,2024-07-26,East,Home Office,Technology,Phones,1,0.3,193.73,8.4
+ORD-20240281,2024-05-10,East,Consumer,Technology,Copiers,2,0.3,662.7,50.39
+ORD-20240282,2025-02-07,South,Corporate,Technology,Phones,5,0.1,2828.33,438.27
+ORD-20240283,2024-05-31,East,Consumer,Office Supplies,Paper,3,0.0,94.64,33.87
+ORD-20240284,2024-02-23,West,Corporate,Technology,Accessories,8,0.3,2719.82,16.57
+ORD-20240285,2024-04-29,East,Home Office,Office Supplies,Storage,7,0.1,122.85,17.53
+ORD-20240286,2025-11-03,South,Corporate,Office Supplies,Appliances,4,0.1,151.76,20.64
+ORD-20240287,2025-09-19,South,Corporate,Office Supplies,Storage,6,0.2,424.31,8.34
+ORD-20240288,2025-08-09,West,Home Office,Office Supplies,Storage,8,0.1,865.77,109.72
+ORD-20240289,2025-09-16,West,Consumer,Technology,Phones,4,0.0,978.66,224.13
+ORD-20240290,2025-02-23,West,Consumer,Office Supplies,Storage,1,0.0,112.38,9.65
+ORD-20240291,2025-02-25,East,Home Office,Office Supplies,Storage,1,0.3,24.43,-1.23
+ORD-20240292,2024-04-13,West,Home Office,Technology,Phones,6,0.0,3444.35,819.01
+ORD-20240293,2024-09-10,Central,Corporate,Office Supplies,Appliances,5,0.4,231.51,-34.97
+ORD-20240294,2024-08-14,South,Consumer,Office Supplies,Paper,4,0.2,374.43,45.52
+ORD-20240295,2024-04-21,East,Consumer,Furniture,Chairs,3,0.0,963.82,162.44
+ORD-20240296,2025-05-24,East,Consumer,Technology,Machines,8,0.0,4409.97,804.88
+ORD-20240297,2025-04-17,Central,Corporate,Office Supplies,Appliances,3,0.2,184.89,7.91
+ORD-20240298,2024-04-08,West,Consumer,Furniture,Chairs,6,0.1,1184.53,117.86
+ORD-20240299,2024-06-01,West,Consumer,Technology,Machines,3,0.0,1749.48,310.16
+ORD-20240300,2024-12-03,Central,Home Office,Office Supplies,Art,7,0.4,374.86,-41.46
+ORD-20240301,2025-12-06,West,Consumer,Office Supplies,Storage,6,0.0,376.49,77.33
+ORD-20240302,2024-06-11,West,Corporate,Technology,Copiers,2,0.1,944.93,262.96
+ORD-20240303,2025-12-20,East,Consumer,Office Supplies,Paper,4,0.0,368.72,129.64
+ORD-20240304,2025-11-11,East,Home Office,Office Supplies,Storage,8,0.0,245.39,51.57
+ORD-20240305,2024-06-09,South,Corporate,Technology,Accessories,7,0.0,3953.38,1024.93
+ORD-20240306,2025-08-02,South,Corporate,Office Supplies,Appliances,7,0.0,569.87,121.69
+ORD-20240307,2025-02-01,Central,Corporate,Furniture,Furnishings,2,0.4,80.48,-7.61
+ORD-20240308,2024-10-03,East,Consumer,Office Supplies,Paper,3,0.1,274.87,62.01
+ORD-20240309,2025-05-18,East,Corporate,Furniture,Chairs,6,0.3,470.97,-31.96
+ORD-20240310,2025-01-26,Central,Consumer,Office Supplies,Art,6,0.4,350.83,-34.0
+ORD-20240311,2024-05-14,South,Home Office,Technology,Copiers,7,0.0,4175.29,1458.4
+ORD-20240312,2024-07-13,East,Consumer,Furniture,Tables,1,0.2,377.12,-32.79
+ORD-20240313,2025-02-04,West,Corporate,Office Supplies,Appliances,2,0.1,119.27,12.64
+ORD-20240314,2025-10-01,South,Corporate,Furniture,Furnishings,7,0.0,2367.43,519.53
+ORD-20240315,2024-02-02,Central,Home Office,Furniture,Tables,8,0.2,1162.11,-115.22
+ORD-20240316,2025-11-18,South,Corporate,Office Supplies,Appliances,2,0.0,203.18,45.32
+ORD-20240317,2025-04-04,West,Corporate,Furniture,Furnishings,2,0.0,545.07,127.5
+ORD-20240318,2025-04-14,East,Consumer,Office Supplies,Storage,6,0.0,113.3,12.37
+ORD-20240319,2025-01-09,Central,Corporate,Office Supplies,Storage,5,0.5,29.91,-0.24
+ORD-20240320,2024-01-22,East,Consumer,Office Supplies,Binders,2,0.5,122.59,-26.96
+ORD-20240321,2025-10-31,Central,Consumer,Technology,Accessories,3,0.1,1574.93,288.93
+ORD-20240322,2024-02-07,Central,Consumer,Office Supplies,Art,7,0.2,240.26,25.02
+ORD-20240323,2024-08-17,Central,Corporate,Office Supplies,Art,6,0.0,822.07,205.33
+ORD-20240324,2024-12-30,West,Home Office,Technology,Machines,4,0.1,1179.4,110.65
+ORD-20240325,2025-07-16,West,Corporate,Technology,Copiers,9,0.1,1765.42,470.71
+ORD-20240326,2025-03-13,East,Consumer,Technology,Machines,2,0.0,231.28,46.17
+ORD-20240327,2024-10-09,East,Corporate,Office Supplies,Paper,7,0.2,666.42,88.76
+ORD-20240328,2024-01-27,West,Home Office,Office Supplies,Binders,8,0.2,120.96,14.96
+ORD-20240329,2024-08-13,East,Consumer,Office Supplies,Storage,1,0.1,113.76,11.24
+ORD-20240330,2024-10-03,Central,Home Office,Office Supplies,Storage,8,0.3,378.17,-9.17
+ORD-20240331,2025-08-31,East,Corporate,Office Supplies,Art,9,0.1,292.76,41.89
+ORD-20240332,2024-10-10,West,Corporate,Technology,Copiers,6,0.0,2720.69,932.8
+ORD-20240333,2025-04-25,East,Corporate,Technology,Copiers,5,0.1,2275.48,601.33
+ORD-20240334,2025-03-28,West,Consumer,Office Supplies,Binders,8,0.1,589.96,125.19
+ORD-20240335,2025-10-20,Central,Corporate,Office Supplies,Paper,7,0.4,159.97,1.35
+ORD-20240336,2025-05-30,South,Home Office,Furniture,Tables,5,0.0,2287.83,192.89
+ORD-20240337,2025-06-30,South,Corporate,Office Supplies,Binders,1,0.2,43.86,3.12
+ORD-20240338,2024-07-10,Central,Consumer,Technology,Machines,4,0.0,843.48,151.53
+ORD-20240339,2024-02-18,South,Corporate,Technology,Copiers,2,0.1,448.5,110.95
+ORD-20240340,2025-05-26,West,Consumer,Office Supplies,Storage,3,0.1,105.05,-2.18
+ORD-20240341,2024-01-17,East,Corporate,Office Supplies,Storage,8,0.1,648.86,61.93
+ORD-20240342,2024-06-20,East,Corporate,Furniture,Tables,2,0.2,326.6,-44.43
+ORD-20240343,2024-08-07,East,Consumer,Office Supplies,Appliances,1,0.3,52.11,1.01
+ORD-20240344,2024-06-06,East,Home Office,Furniture,Chairs,7,0.3,1960.56,-147.4
+ORD-20240345,2025-04-21,South,Corporate,Office Supplies,Binders,3,0.3,174.07,-4.42
+ORD-20240346,2024-02-15,Central,Corporate,Technology,Copiers,9,0.1,4684.05,1247.98
+ORD-20240347,2025-01-07,Central,Consumer,Technology,Accessories,3,0.2,1314.58,115.7
+ORD-20240348,2025-06-01,Central,Home Office,Furniture,Chairs,2,0.4,107.36,-17.26
+ORD-20240349,2024-04-08,Central,Home Office,Furniture,Chairs,4,0.0,1381.04,258.19
+ORD-20240350,2024-02-06,South,Consumer,Furniture,Furnishings,3,0.0,470.55,99.59
+ORD-20240351,2024-10-06,Central,Consumer,Furniture,Bookcases,4,0.1,287.79,8.61
+ORD-20240352,2024-12-14,East,Corporate,Office Supplies,Binders,2,0.2,176.74,24.65
+ORD-20240353,2025-05-11,East,Corporate,Technology,Copiers,7,0.2,2610.5,463.48
+ORD-20240354,2024-10-28,East,Consumer,Office Supplies,Art,7,0.0,620.92,167.28
+ORD-20240355,2024-06-29,East,Corporate,Office Supplies,Paper,6,0.1,325.12,79.52
+ORD-20240356,2025-08-29,Central,Corporate,Office Supplies,Art,1,0.0,86.01,11.67
+ORD-20240357,2024-04-08,Central,Corporate,Furniture,Bookcases,6,0.3,1237.45,-173.56
+ORD-20240358,2025-11-30,West,Corporate,Furniture,Furnishings,4,0.0,1689.83,377.63
+ORD-20240359,2024-04-25,East,Home Office,Office Supplies,Art,8,0.1,154.73,17.46
+ORD-20240360,2024-07-09,West,Consumer,Technology,Machines,3,0.1,1484.64,125.34
+ORD-20240361,2024-09-09,South,Home Office,Office Supplies,Binders,8,0.2,676.54,69.06
+ORD-20240362,2024-06-09,East,Consumer,Office Supplies,Binders,4,0.5,254.8,-34.74
+ORD-20240363,2024-09-12,South,Home Office,Office Supplies,Appliances,3,0.0,252.75,56.98
+ORD-20240364,2024-11-18,Central,Corporate,Office Supplies,Appliances,5,0.0,200.81,43.63
+ORD-20240365,2024-05-07,Central,Consumer,Office Supplies,Paper,7,0.3,582.25,53.94
+ORD-20240366,2024-01-18,East,Consumer,Office Supplies,Paper,3,0.1,182.25,51.02
+ORD-20240367,2025-07-19,East,Home Office,Furniture,Furnishings,2,0.1,378.79,56.14
+ORD-20240368,2025-07-23,South,Home Office,Office Supplies,Storage,7,0.0,855.91,178.26
+ORD-20240369,2024-11-18,East,Corporate,Office Supplies,Art,9,0.0,848.91,215.46
+ORD-20240370,2025-11-16,West,Corporate,Office Supplies,Art,1,0.0,118.86,21.54
+ORD-20240371,2025-09-17,West,Consumer,Technology,Copiers,8,0.3,3010.57,278.16
+ORD-20240372,2024-10-14,East,Home Office,Furniture,Chairs,2,0.1,837.68,104.08
+ORD-20240373,2025-10-24,West,Consumer,Office Supplies,Storage,8,0.3,224.02,-23.43
+ORD-20240374,2025-09-30,West,Home Office,Office Supplies,Storage,8,0.1,256.07,34.54
+ORD-20240375,2024-06-03,West,Consumer,Technology,Machines,5,0.1,2661.74,252.6
+ORD-20240376,2025-05-04,East,Consumer,Office Supplies,Art,1,0.2,77.61,9.85
+ORD-20240377,2025-01-20,East,Consumer,Furniture,Tables,2,0.0,537.96,52.89
+ORD-20240378,2024-04-13,South,Consumer,Office Supplies,Binders,8,0.1,217.61,22.13
+ORD-20240379,2025-01-27,West,Consumer,Office Supplies,Appliances,7,0.0,402.69,95.4
+ORD-20240380,2024-09-02,East,Corporate,Technology,Copiers,8,0.0,3485.43,1231.91
+ORD-20240381,2024-06-24,East,Home Office,Furniture,Chairs,9,0.0,3372.14,597.82
+ORD-20240382,2024-02-08,Central,Corporate,Furniture,Tables,7,0.5,1503.77,-522.84
+ORD-20240383,2025-04-21,West,Corporate,Office Supplies,Art,9,0.0,666.31,163.18
+ORD-20240384,2025-11-12,West,Corporate,Office Supplies,Paper,9,0.3,483.84,39.74
+ORD-20240385,2025-06-21,West,Corporate,Office Supplies,Binders,9,0.4,414.05,-21.69
+ORD-20240386,2025-02-11,Central,Consumer,Office Supplies,Appliances,6,0.0,726.67,159.22
+ORD-20240387,2025-06-08,West,Home Office,Office Supplies,Storage,6,0.1,477.9,38.61
+ORD-20240388,2025-05-20,South,Home Office,Office Supplies,Storage,1,0.1,94.35,18.31
+ORD-20240389,2024-02-05,Central,Consumer,Furniture,Furnishings,5,0.1,2000.66,272.46
+ORD-20240390,2025-11-15,West,Consumer,Office Supplies,Appliances,1,0.0,55.66,15.25
+ORD-20240391,2024-01-20,South,Home Office,Furniture,Tables,8,0.1,1089.49,-6.0
+ORD-20240392,2024-11-16,Central,Corporate,Furniture,Chairs,6,0.3,1046.61,-71.38
+ORD-20240393,2025-05-26,East,Home Office,Office Supplies,Paper,5,0.0,545.88,164.94
+ORD-20240394,2025-02-03,East,Corporate,Office Supplies,Art,7,0.0,639.95,165.22
+ORD-20240395,2025-10-15,South,Consumer,Office Supplies,Binders,3,0.1,291.56,53.43
+ORD-20240396,2025-04-15,Central,Consumer,Office Supplies,Binders,1,0.0,89.4,8.66
+ORD-20240397,2024-05-22,West,Corporate,Technology,Machines,5,0.3,1408.73,-110.77
+ORD-20240398,2024-04-01,East,Consumer,Technology,Copiers,1,0.0,213.62,73.44
+ORD-20240399,2024-12-19,West,Consumer,Technology,Machines,7,0.1,1457.4,129.07
+ORD-20240400,2025-12-27,South,Corporate,Office Supplies,Appliances,1,0.3,32.63,8.03
+ORD-20240401,2024-02-20,East,Consumer,Technology,Copiers,3,0.0,773.31,269.79
+ORD-20240402,2025-10-26,South,Corporate,Technology,Accessories,8,0.0,4921.82,1273.28
+ORD-20240403,2025-11-28,West,Consumer,Technology,Machines,8,0.0,2196.9,397.56
+ORD-20240404,2025-07-28,South,Home Office,Technology,Machines,1,0.0,83.92,20.91
+ORD-20240405,2024-07-08,Central,Home Office,Office Supplies,Paper,2,0.5,126.42,-4.19
+ORD-20240406,2024-05-04,Central,Home Office,Technology,Phones,5,0.4,975.23,-106.37
+ORD-20240407,2024-05-29,East,Consumer,Technology,Accessories,4,0.1,1793.93,299.49
+ORD-20240408,2024-11-09,East,Corporate,Furniture,Bookcases,4,0.0,1263.29,162.59
+ORD-20240409,2025-07-23,East,Corporate,Office Supplies,Storage,4,0.2,36.5,0.11
+ORD-20240410,2024-12-07,West,Home Office,Office Supplies,Appliances,5,0.1,84.33,12.13
+ORD-20240411,2024-10-31,Central,Home Office,Office Supplies,Art,7,0.3,158.9,1.88
+ORD-20240412,2025-11-22,Central,Consumer,Office Supplies,Paper,5,0.0,206.05,64.69
+ORD-20240413,2025-11-12,Central,Consumer,Technology,Phones,8,0.3,3606.27,-50.77
+ORD-20240414,2024-02-23,West,Home Office,Office Supplies,Binders,8,0.0,244.64,62.12
+ORD-20240415,2025-03-19,West,Consumer,Office Supplies,Appliances,6,0.0,501.24,112.11
+ORD-20240416,2025-09-04,East,Consumer,Office Supplies,Appliances,3,0.1,32.88,-4.21
+ORD-20240417,2024-09-20,East,Consumer,Technology,Machines,5,0.0,1288.64,241.46
+ORD-20240418,2024-02-22,Central,Consumer,Furniture,Chairs,7,0.4,1198.73,-179.51
+ORD-20240419,2025-07-25,West,Consumer,Technology,Machines,4,0.3,1311.44,-99.29
+ORD-20240420,2025-09-11,West,Consumer,Furniture,Bookcases,4,0.1,870.47,28.13
+ORD-20240421,2024-01-05,East,Consumer,Office Supplies,Art,4,0.0,257.98,65.72
+ORD-20240422,2024-04-12,South,Consumer,Technology,Copiers,7,0.2,1151.66,215.44
+ORD-20240423,2024-07-14,East,Consumer,Office Supplies,Storage,3,0.0,65.64,3.8
+ORD-20240424,2024-12-15,West,Home Office,Office Supplies,Appliances,4,0.1,395.48,36.46
+ORD-20240425,2024-02-16,East,Corporate,Furniture,Bookcases,5,0.0,2283.48,275.24
+ORD-20240426,2025-10-17,South,Home Office,Office Supplies,Storage,4,0.0,161.63,40.25
+ORD-20240427,2024-09-25,South,Consumer,Office Supplies,Storage,7,0.3,218.4,-11.42
+ORD-20240428,2025-01-04,East,Consumer,Office Supplies,Binders,9,0.3,211.39,2.59
+ORD-20240429,2025-09-27,East,Home Office,Technology,Machines,9,0.0,1541.96,289.52
+ORD-20240430,2024-04-15,Central,Consumer,Office Supplies,Binders,9,0.0,151.3,38.56
+ORD-20240431,2025-10-31,West,Consumer,Furniture,Tables,5,0.1,2147.54,-17.98
+ORD-20240432,2025-10-20,East,Consumer,Technology,Phones,1,0.2,68.42,-2.96
+ORD-20240433,2025-10-18,Central,Consumer,Office Supplies,Binders,4,0.2,437.1,55.69
+ORD-20240434,2024-04-29,West,Corporate,Technology,Machines,8,0.0,1064.97,183.53
+ORD-20240435,2025-08-26,West,Consumer,Technology,Machines,5,0.0,649.64,105.4
+ORD-20240436,2024-02-27,Central,Consumer,Technology,Accessories,5,0.2,1978.77,184.95
+ORD-20240437,2024-12-11,West,Corporate,Office Supplies,Art,5,0.0,544.1,132.35
+ORD-20240438,2025-04-18,West,Consumer,Furniture,Tables,6,0.2,361.23,-38.07
+ORD-20240439,2024-04-26,West,Home Office,Office Supplies,Appliances,4,0.2,400.61,12.01
+ORD-20240440,2024-05-06,South,Corporate,Furniture,Tables,4,0.4,854.79,-228.26
+ORD-20240441,2025-01-27,Central,Corporate,Furniture,Furnishings,6,0.1,1918.94,266.2
+ORD-20240442,2025-10-02,South,Corporate,Office Supplies,Storage,4,0.1,244.93,42.8
+ORD-20240443,2024-02-27,East,Consumer,Office Supplies,Appliances,7,0.1,144.53,6.16
+ORD-20240444,2025-09-25,South,Consumer,Furniture,Bookcases,5,0.0,1983.8,239.34
+ORD-20240445,2025-05-27,West,Consumer,Office Supplies,Art,2,0.2,156.16,21.96
+ORD-20240446,2024-04-05,Central,Consumer,Office Supplies,Paper,6,0.1,355.2,74.05
+ORD-20240447,2025-09-29,East,Home Office,Office Supplies,Appliances,1,0.1,82.16,13.36
+ORD-20240448,2024-04-27,West,Home Office,Office Supplies,Storage,9,0.0,1176.77,227.45
+ORD-20240449,2025-07-13,Central,Home Office,Furniture,Chairs,4,0.4,653.75,-95.04
+ORD-20240450,2025-08-23,Central,Home Office,Furniture,Tables,5,0.3,1098.4,-184.85
+ORD-20240451,2025-05-02,East,Home Office,Furniture,Tables,8,0.5,840.09,-298.37
+ORD-20240452,2024-08-24,Central,Corporate,Office Supplies,Art,4,0.1,319.37,50.46
+ORD-20240453,2024-09-28,South,Consumer,Office Supplies,Art,5,0.1,432.17,69.4
+ORD-20240454,2024-07-07,Central,Corporate,Office Supplies,Binders,7,0.4,110.94,-6.29
+ORD-20240455,2025-12-04,Central,Consumer,Office Supplies,Art,4,0.1,337.81,60.83
+ORD-20240456,2025-03-22,East,Consumer,Technology,Machines,6,0.2,635.98,3.74
+ORD-20240457,2025-08-03,East,Corporate,Office Supplies,Art,6,0.0,693.56,169.07
+ORD-20240458,2024-09-03,West,Consumer,Furniture,Furnishings,6,0.1,1379.19,175.42
+ORD-20240459,2024-03-16,South,Consumer,Office Supplies,Storage,5,0.0,248.73,59.39
+ORD-20240460,2024-06-02,East,Corporate,Furniture,Bookcases,5,0.1,1415.42,58.67
+ORD-20240461,2025-10-17,Central,Consumer,Office Supplies,Binders,3,0.3,220.36,1.83
+ORD-20240462,2025-03-10,West,Consumer,Office Supplies,Storage,3,0.1,194.95,8.51
+ORD-20240463,2024-03-26,Central,Home Office,Furniture,Furnishings,3,0.2,762.38,43.38
+ORD-20240464,2025-11-27,East,Corporate,Office Supplies,Paper,4,0.1,180.04,32.15
+ORD-20240465,2024-10-11,West,Home Office,Office Supplies,Storage,7,0.0,653.28,135.45
+ORD-20240466,2024-08-07,South,Corporate,Office Supplies,Storage,5,0.0,255.25,43.69
+ORD-20240467,2024-03-09,South,Corporate,Office Supplies,Binders,1,0.1,88.1,23.72
+ORD-20240468,2024-02-16,East,Home Office,Office Supplies,Paper,9,0.0,162.58,35.17
+ORD-20240469,2024-04-03,West,Consumer,Furniture,Tables,3,0.2,621.04,-63.32
+ORD-20240470,2025-03-28,West,Corporate,Office Supplies,Storage,5,0.1,303.59,33.0
+ORD-20240471,2024-07-22,East,Corporate,Technology,Machines,1,0.0,624.1,131.89
+ORD-20240472,2024-08-05,East,Consumer,Office Supplies,Storage,5,0.0,489.15,93.49
+ORD-20240473,2025-04-18,West,Consumer,Office Supplies,Paper,2,0.1,222.03,61.02
+ORD-20240474,2025-03-07,Central,Corporate,Furniture,Bookcases,9,0.1,1898.46,61.93
+ORD-20240475,2024-12-06,South,Consumer,Technology,Machines,5,0.3,440.83,-29.02
+ORD-20240476,2025-07-04,Central,Home Office,Office Supplies,Storage,4,0.1,402.66,58.22
+ORD-20240477,2025-09-03,East,Home Office,Office Supplies,Binders,6,0.0,623.21,177.99
+ORD-20240478,2024-10-15,West,Home Office,Office Supplies,Appliances,5,0.1,504.77,47.89
+ORD-20240479,2024-09-10,West,Home Office,Furniture,Tables,1,0.2,247.55,-24.65
+ORD-20240480,2024-12-22,East,Home Office,Technology,Accessories,6,0.0,1219.86,317.71
+ORD-20240481,2024-01-23,East,Consumer,Technology,Accessories,4,0.2,900.06,91.16
+ORD-20240482,2025-06-05,East,Consumer,Office Supplies,Binders,7,0.1,558.57,110.62
+ORD-20240483,2024-04-09,West,Home Office,Office Supplies,Binders,5,0.4,265.7,-28.3
+ORD-20240484,2024-06-28,West,Consumer,Office Supplies,Appliances,3,0.0,49.95,12.05
+ORD-20240485,2024-08-10,South,Consumer,Furniture,Bookcases,4,0.0,1075.01,129.39
+ORD-20240486,2025-10-20,South,Corporate,Furniture,Bookcases,5,0.0,407.13,45.42
+ORD-20240487,2025-03-17,South,Corporate,Technology,Phones,1,0.1,241.49,20.91
+ORD-20240488,2025-08-30,West,Consumer,Office Supplies,Binders,9,0.0,284.31,64.01
+ORD-20240489,2024-11-20,South,Consumer,Office Supplies,Appliances,2,0.0,194.82,41.59
+ORD-20240490,2025-05-30,East,Consumer,Office Supplies,Binders,1,0.5,6.44,-4.28
+ORD-20240491,2024-01-16,East,Corporate,Technology,Accessories,7,0.0,2128.66,558.42
+ORD-20240492,2024-12-01,East,Corporate,Furniture,Tables,2,0.3,470.69,-74.05
+ORD-20240493,2024-09-14,Central,Home Office,Office Supplies,Appliances,8,0.2,396.24,15.03
+ORD-20240494,2025-05-11,Central,Consumer,Office Supplies,Art,4,0.0,490.54,131.26
+ORD-20240495,2024-06-08,Central,Consumer,Office Supplies,Paper,6,0.2,299.31,37.17
+ORD-20240496,2025-04-19,Central,Corporate,Technology,Copiers,8,0.2,977.38,188.96
+ORD-20240497,2025-10-25,Central,Consumer,Furniture,Bookcases,7,0.5,1117.09,-350.68
+ORD-20240498,2025-11-20,East,Consumer,Office Supplies,Storage,3,0.0,352.72,64.7
+ORD-20240499,2025-11-05,East,Consumer,Furniture,Furnishings,9,0.0,3489.16,768.1
+ORD-20240500,2025-01-14,West,Consumer,Technology,Phones,5,0.1,516.28,68.77
+ORD-20240501,2025-06-28,West,Consumer,Technology,Accessories,9,0.0,1964.43,505.32
+ORD-20240502,2025-11-21,East,Consumer,Technology,Phones,2,0.0,974.43,231.37
+ORD-20240503,2025-03-02,South,Consumer,Technology,Machines,1,0.1,514.03,50.63
+ORD-20240504,2025-09-04,Central,Consumer,Office Supplies,Storage,9,0.0,759.38,159.11
+ORD-20240505,2024-09-24,Central,Consumer,Technology,Copiers,9,0.3,2497.49,252.62
+ORD-20240506,2025-07-30,Central,Corporate,Technology,Machines,9,0.1,1636.01,145.64
+ORD-20240507,2025-02-20,Central,Consumer,Furniture,Chairs,8,0.4,1700.67,-253.68
+ORD-20240508,2024-06-16,Central,Consumer,Office Supplies,Paper,9,0.0,1119.31,346.34
+ORD-20240509,2024-02-12,West,Consumer,Technology,Phones,5,0.2,634.93,60.84
+ORD-20240510,2025-07-09,West,Corporate,Technology,Copiers,6,0.0,1884.53,659.59
+ORD-20240511,2024-10-11,South,Consumer,Office Supplies,Appliances,3,0.0,375.65,79.08
+ORD-20240512,2025-01-31,Central,Corporate,Technology,Phones,7,0.3,2157.23,-39.59
+ORD-20240513,2024-01-12,East,Corporate,Furniture,Bookcases,5,0.0,810.89,90.64
+ORD-20240514,2025-08-29,East,Corporate,Office Supplies,Binders,7,0.0,766.33,209.47
+ORD-20240515,2024-10-28,East,Consumer,Office Supplies,Art,9,0.0,1146.8,283.82
+ORD-20240516,2024-09-09,South,Home Office,Furniture,Chairs,2,0.3,252.6,1.09
+ORD-20240517,2025-05-13,Central,Consumer,Technology,Accessories,1,0.1,415.38,66.28
+ORD-20240518,2024-02-04,South,Consumer,Technology,Machines,5,0.0,2345.56,413.72
+ORD-20240519,2025-12-27,South,Consumer,Office Supplies,Storage,7,0.1,170.85,26.41
+ORD-20240520,2024-03-30,Central,Consumer,Technology,Machines,7,0.2,2738.15,36.59
+ORD-20240521,2025-08-27,West,Home Office,Office Supplies,Art,5,0.0,463.43,101.94
+ORD-20240522,2025-08-24,Central,Home Office,Furniture,Furnishings,4,0.2,1506.88,80.98
+ORD-20240523,2025-02-21,Central,Consumer,Furniture,Furnishings,1,0.0,193.87,30.23
+ORD-20240524,2024-04-24,South,Corporate,Furniture,Bookcases,4,0.1,585.19,27.66
+ORD-20240525,2025-09-08,West,Corporate,Office Supplies,Appliances,4,0.3,226.11,-19.4
+ORD-20240526,2024-07-14,West,Consumer,Furniture,Tables,7,0.2,1581.6,-152.87
+ORD-20240527,2025-05-15,East,Consumer,Technology,Copiers,5,0.1,2060.97,533.05
+ORD-20240528,2025-09-17,South,Home Office,Office Supplies,Storage,1,0.0,27.86,-8.72
+ORD-20240529,2025-05-07,East,Consumer,Technology,Copiers,6,0.2,1236.46,231.47
+ORD-20240530,2024-03-15,West,Consumer,Furniture,Tables,4,0.1,1028.56,-20.7
+ORD-20240531,2025-02-16,West,Consumer,Office Supplies,Appliances,2,0.0,207.92,37.46
+ORD-20240532,2025-01-10,East,Corporate,Technology,Machines,9,0.3,3195.02,-230.77
+ORD-20240533,2025-02-23,West,Consumer,Technology,Accessories,8,0.0,3488.47,920.3
+ORD-20240534,2025-12-29,East,Home Office,Office Supplies,Appliances,7,0.0,681.14,147.19
+ORD-20240535,2024-10-03,South,Consumer,Furniture,Furnishings,7,0.0,2744.07,605.5
+ORD-20240536,2025-11-06,West,Corporate,Office Supplies,Storage,9,0.0,98.17,19.77
+ORD-20240537,2025-01-28,West,Home Office,Technology,Machines,6,0.3,2710.58,-202.37
+ORD-20240538,2025-04-01,East,Consumer,Technology,Accessories,3,0.0,861.2,214.98
+ORD-20240539,2024-07-10,Central,Corporate,Office Supplies,Appliances,1,0.0,133.94,21.02
+ORD-20240540,2025-11-19,South,Home Office,Furniture,Chairs,3,0.0,1018.08,174.79
+ORD-20240541,2024-04-08,Central,Consumer,Technology,Machines,5,0.0,1952.2,349.77
+ORD-20240542,2025-07-01,East,Corporate,Office Supplies,Paper,1,0.2,93.24,15.75
+ORD-20240543,2024-04-05,East,Home Office,Technology,Machines,4,0.0,2040.34,380.4
+ORD-20240544,2025-10-25,East,Corporate,Technology,Phones,9,0.0,4031.59,973.61
+ORD-20240545,2025-10-24,Central,Consumer,Furniture,Tables,1,0.1,69.77,-3.41
+ORD-20240546,2024-07-08,West,Corporate,Technology,Copiers,2,0.0,1030.41,359.65
+ORD-20240547,2024-02-06,East,Corporate,Office Supplies,Appliances,7,0.0,646.27,155.48
+ORD-20240548,2025-01-03,South,Home Office,Office Supplies,Paper,4,0.0,370.54,120.26
+ORD-20240549,2025-11-25,Central,Corporate,Technology,Accessories,1,0.5,161.41,-20.36
+ORD-20240550,2025-06-08,East,Corporate,Office Supplies,Binders,1,0.2,28.09,18.46
+ORD-20240551,2024-10-05,West,Home Office,Furniture,Bookcases,9,0.0,3248.13,380.9
+ORD-20240552,2024-08-04,East,Consumer,Technology,Phones,9,0.0,1133.38,281.19
+ORD-20240553,2024-09-29,West,Home Office,Technology,Phones,9,0.2,1583.74,104.63
+ORD-20240554,2024-03-02,Central,Corporate,Office Supplies,Paper,7,0.0,326.95,102.1
+ORD-20240555,2025-08-18,West,Home Office,Office Supplies,Paper,2,0.2,57.86,30.1
+ORD-20240556,2025-12-29,West,Consumer,Office Supplies,Art,5,0.0,617.21,154.82
+ORD-20240557,2024-12-07,East,Home Office,Furniture,Tables,2,0.0,849.86,68.84
+ORD-20240558,2025-01-31,Central,Consumer,Technology,Copiers,1,0.2,450.9,87.76
+ORD-20240559,2025-11-29,Central,Consumer,Office Supplies,Appliances,4,0.4,275.19,-37.47
+ORD-20240560,2024-01-19,East,Corporate,Furniture,Furnishings,7,0.1,1367.56,183.58
+ORD-20240561,2024-06-25,West,Consumer,Technology,Phones,7,0.0,2493.91,591.79
+ORD-20240562,2025-09-03,South,Consumer,Furniture,Tables,1,0.2,364.08,-34.82
+ORD-20240563,2025-01-30,Central,Corporate,Office Supplies,Paper,4,0.0,67.97,10.69
+ORD-20240564,2025-03-20,East,Consumer,Furniture,Furnishings,3,0.1,746.93,91.39
+ORD-20240565,2024-08-20,East,Corporate,Office Supplies,Storage,6,0.0,447.86,77.05
+ORD-20240566,2024-03-16,South,Consumer,Technology,Copiers,5,0.2,520.95,101.98
+ORD-20240567,2024-09-21,West,Home Office,Office Supplies,Storage,5,0.1,458.36,43.37
+ORD-20240568,2025-03-30,Central,Home Office,Technology,Phones,6,0.3,2389.9,-31.68
+ORD-20240569,2025-12-18,West,Corporate,Furniture,Tables,6,0.1,1577.55,-10.82
+ORD-20240570,2025-01-18,West,Consumer,Furniture,Furnishings,2,0.1,408.75,49.54
+ORD-20240571,2025-07-17,West,Consumer,Office Supplies,Appliances,2,0.0,67.78,11.32
+ORD-20240572,2025-05-20,East,Consumer,Technology,Accessories,5,0.2,1979.87,178.09
+ORD-20240573,2025-01-01,West,Consumer,Technology,Copiers,6,0.2,2435.87,436.49
+ORD-20240574,2024-05-23,Central,Consumer,Technology,Accessories,6,0.5,815.11,-127.6
+ORD-20240575,2024-03-09,Central,Consumer,Technology,Phones,3,0.5,193.02,-16.58
+ORD-20240576,2024-04-08,East,Corporate,Technology,Copiers,9,0.2,2450.78,444.16
+ORD-20240577,2025-01-30,East,Corporate,Technology,Accessories,9,0.0,1331.55,355.62
+ORD-20240578,2024-01-25,East,Corporate,Technology,Phones,3,0.1,1104.95,169.57
+ORD-20240579,2025-04-13,Central,Home Office,Furniture,Furnishings,5,0.4,311.33,-35.12
+ORD-20240580,2025-04-28,South,Corporate,Office Supplies,Art,3,0.0,108.57,35.27
+ORD-20240581,2025-07-18,South,Consumer,Technology,Copiers,8,0.1,1281.53,331.1
+ORD-20240582,2024-05-30,East,Consumer,Furniture,Tables,2,0.3,316.22,-60.89
+ORD-20240583,2024-05-23,East,Home Office,Technology,Phones,7,0.2,2304.86,169.04
+ORD-20240584,2025-07-22,Central,Consumer,Office Supplies,Paper,2,0.2,191.75,26.87
+ORD-20240585,2024-02-08,Central,Consumer,Office Supplies,Art,4,0.2,346.68,32.24
+ORD-20240586,2024-04-18,East,Consumer,Technology,Phones,1,0.0,641.25,143.31
+ORD-20240587,2025-11-23,East,Home Office,Technology,Copiers,8,0.0,3218.3,1125.93
+ORD-20240588,2024-02-11,West,Corporate,Office Supplies,Binders,6,0.3,388.47,5.67
+ORD-20240589,2024-07-04,South,Corporate,Technology,Accessories,6,0.0,1422.44,377.98
+ORD-20240590,2025-02-01,West,Consumer,Office Supplies,Paper,5,0.0,309.43,105.18
+ORD-20240591,2024-08-10,South,Corporate,Technology,Accessories,8,0.0,2184.99,573.31
+ORD-20240592,2025-09-25,West,Home Office,Office Supplies,Appliances,9,0.2,377.34,8.31
+ORD-20240593,2024-05-12,West,Consumer,Furniture,Chairs,4,0.0,767.88,134.58
+ORD-20240594,2024-06-11,South,Corporate,Furniture,Bookcases,6,0.1,684.54,15.64
+ORD-20240595,2024-08-02,Central,Consumer,Office Supplies,Art,7,0.5,151.67,-24.22
+ORD-20240596,2024-08-22,South,Consumer,Furniture,Bookcases,2,0.0,874.02,102.0
+ORD-20240597,2025-10-19,Central,Home Office,Furniture,Chairs,4,0.1,1703.18,174.75
+ORD-20240598,2025-08-10,South,Consumer,Office Supplies,Paper,1,0.0,24.45,6.59
+ORD-20240599,2024-01-09,West,Home Office,Office Supplies,Art,5,0.2,72.35,-1.05
+ORD-20240600,2024-03-14,South,Consumer,Furniture,Chairs,2,0.1,247.13,10.36
+ORD-20240601,2025-05-06,East,Consumer,Office Supplies,Storage,5,0.3,186.39,-20.88
+ORD-20240602,2024-09-09,West,Consumer,Office Supplies,Paper,3,0.0,233.4,74.2
+ORD-20240603,2024-08-17,Central,Consumer,Office Supplies,Appliances,1,0.0,110.68,43.14
+ORD-20240604,2025-06-02,West,Corporate,Furniture,Bookcases,8,0.0,3624.43,429.2
+ORD-20240605,2024-06-22,West,Corporate,Furniture,Tables,9,0.1,3671.98,-12.94
+ORD-20240606,2025-10-14,East,Consumer,Office Supplies,Art,5,0.1,128.55,22.67
+ORD-20240607,2024-06-16,Central,Corporate,Technology,Phones,3,0.2,1314.57,105.54
+ORD-20240608,2024-06-18,West,Consumer,Furniture,Chairs,2,0.3,270.78,-23.39
+ORD-20240609,2025-01-27,West,Consumer,Office Supplies,Storage,9,0.2,77.79,-0.23
+ORD-20240610,2025-09-25,Central,Corporate,Technology,Machines,5,0.1,2913.26,276.96
+ORD-20240611,2024-07-12,South,Consumer,Furniture,Chairs,4,0.2,1568.26,35.77
+ORD-20240612,2025-05-31,West,Consumer,Technology,Machines,9,0.0,4146.86,746.11
+ORD-20240613,2024-01-29,West,Consumer,Office Supplies,Storage,9,0.0,1004.68,203.78
+ORD-20240614,2024-06-13,Central,Consumer,Furniture,Furnishings,1,0.0,163.84,46.97
+ORD-20240615,2025-02-25,East,Consumer,Technology,Machines,2,0.2,724.76,4.78
+ORD-20240616,2024-12-04,East,Consumer,Office Supplies,Paper,6,0.1,238.26,43.32
+ORD-20240617,2025-10-09,South,Consumer,Office Supplies,Storage,4,0.0,475.47,90.75
+ORD-20240618,2025-05-10,West,Consumer,Technology,Phones,8,0.1,1146.33,171.58
+ORD-20240619,2024-12-30,East,Consumer,Technology,Accessories,6,0.1,2783.15,488.03
+ORD-20240620,2024-12-07,West,Corporate,Office Supplies,Binders,3,0.0,266.86,86.85
+ORD-20240621,2025-05-14,East,Corporate,Office Supplies,Paper,2,0.0,238.82,75.31
+ORD-20240622,2025-10-18,Central,Consumer,Technology,Accessories,1,0.2,346.83,40.86
+ORD-20240623,2025-05-25,Central,Consumer,Technology,Machines,3,0.3,660.14,-54.19
+ORD-20240624,2024-11-22,South,Consumer,Furniture,Furnishings,4,0.0,665.32,136.45
+ORD-20240625,2024-08-04,West,Consumer,Furniture,Bookcases,4,0.0,1554.02,177.73
+ORD-20240626,2024-10-27,Central,Consumer,Technology,Phones,4,0.0,834.91,204.36
+ORD-20240627,2024-05-11,Central,Consumer,Office Supplies,Storage,8,0.4,615.68,-77.07
+ORD-20240628,2024-03-10,Central,Corporate,Furniture,Chairs,3,0.1,725.63,88.93
+ORD-20240629,2024-09-08,East,Corporate,Office Supplies,Appliances,2,0.0,135.6,15.36
+ORD-20240630,2025-02-18,East,Consumer,Office Supplies,Art,9,0.0,738.16,180.93
+ORD-20240631,2025-03-20,Central,Consumer,Furniture,Tables,6,0.4,694.05,-188.19
+ORD-20240632,2024-06-30,East,Corporate,Technology,Copiers,6,0.0,3239.17,1149.89
+ORD-20240633,2024-06-15,South,Consumer,Office Supplies,Appliances,2,0.0,77.29,14.17
+ORD-20240634,2024-03-31,East,Consumer,Furniture,Chairs,7,0.0,1761.87,338.19
+ORD-20240635,2025-12-14,West,Consumer,Office Supplies,Appliances,7,0.0,193.45,47.17
+ORD-20240636,2025-06-14,East,Corporate,Office Supplies,Paper,6,0.0,558.5,177.52
+ORD-20240637,2024-02-08,Central,Corporate,Office Supplies,Storage,1,0.0,139.77,24.25
+ORD-20240638,2024-05-05,West,Home Office,Furniture,Tables,2,0.2,715.04,-75.49
+ORD-20240639,2025-03-26,South,Home Office,Furniture,Furnishings,6,0.0,1913.29,430.55
+ORD-20240640,2024-06-21,East,Home Office,Office Supplies,Paper,2,0.1,90.93,24.11
+ORD-20240641,2025-10-14,South,Home Office,Technology,Accessories,5,0.1,1271.3,232.52
+ORD-20240642,2024-08-07,East,Corporate,Technology,Copiers,1,0.0,86.79,37.94
+ORD-20240643,2025-09-29,East,Consumer,Office Supplies,Appliances,5,0.1,553.57,96.94
+ORD-20240644,2024-02-27,South,Consumer,Technology,Phones,5,0.0,2314.23,555.73
+ORD-20240645,2025-10-21,Central,Corporate,Technology,Accessories,4,0.3,1044.38,8.9
+ORD-20240646,2025-04-20,Central,Corporate,Office Supplies,Paper,4,0.0,137.88,62.08
+ORD-20240647,2025-03-31,East,Consumer,Technology,Machines,6,0.1,582.84,51.06
+ORD-20240648,2024-12-26,South,Home Office,Furniture,Bookcases,3,0.2,418.99,-13.01
+ORD-20240649,2024-01-01,Central,Consumer,Office Supplies,Appliances,4,0.3,131.3,3.84
+ORD-20240650,2025-01-21,East,Consumer,Office Supplies,Paper,3,0.0,264.88,78.44
+ORD-20240651,2024-12-13,Central,Home Office,Office Supplies,Paper,6,0.4,385.84,-0.53
+ORD-20240652,2024-07-08,West,Home Office,Furniture,Chairs,9,0.1,1079.42,91.6
+ORD-20240653,2025-05-19,Central,Consumer,Technology,Accessories,1,0.5,44.17,-1.97
+ORD-20240654,2024-07-09,West,Corporate,Technology,Machines,1,0.0,510.25,85.73
+ORD-20240655,2025-05-22,West,Consumer,Furniture,Bookcases,2,0.0,379.44,32.86
+ORD-20240656,2025-01-03,South,Consumer,Office Supplies,Binders,2,0.0,255.82,74.93
+ORD-20240657,2025-02-12,Central,Consumer,Office Supplies,Paper,1,0.0,70.98,18.48
+ORD-20240658,2024-04-26,East,Consumer,Office Supplies,Paper,3,0.1,72.74,25.3
+ORD-20240659,2024-05-13,East,Consumer,Technology,Phones,4,0.0,2192.95,530.28
+ORD-20240660,2024-02-27,Central,Consumer,Office Supplies,Art,6,0.2,155.45,29.04
+ORD-20240661,2025-07-09,South,Home Office,Furniture,Bookcases,5,0.0,703.53,99.98
+ORD-20240662,2025-11-15,West,Corporate,Technology,Accessories,3,0.2,497.9,42.05
+ORD-20240663,2025-11-02,Central,Consumer,Office Supplies,Art,7,0.3,98.88,-1.42
+ORD-20240664,2024-06-21,South,Corporate,Office Supplies,Appliances,1,0.2,57.3,-4.43
+ORD-20240665,2024-05-28,Central,Corporate,Technology,Phones,6,0.0,2940.31,717.27
+ORD-20240666,2024-03-20,South,Home Office,Technology,Copiers,3,0.1,839.6,211.09
+ORD-20240667,2024-07-31,East,Home Office,Technology,Phones,4,0.3,1532.2,-28.47
+ORD-20240668,2024-07-21,West,Consumer,Office Supplies,Art,2,0.0,226.73,49.94
+ORD-20240669,2024-08-16,West,Corporate,Office Supplies,Binders,3,0.1,62.15,8.53
+ORD-20240670,2025-11-06,East,Consumer,Technology,Accessories,4,0.0,1268.85,339.22
+ORD-20240671,2024-08-14,West,Consumer,Office Supplies,Binders,2,0.1,75.03,8.77
+ORD-20240672,2025-10-20,East,Corporate,Office Supplies,Storage,7,0.1,167.68,19.06
+ORD-20240673,2025-06-15,East,Home Office,Technology,Machines,5,0.0,1382.59,241.05
+ORD-20240674,2025-03-16,West,Consumer,Office Supplies,Paper,6,0.0,276.17,95.06
+ORD-20240675,2025-02-05,East,Corporate,Furniture,Chairs,9,0.0,4337.97,788.35
+ORD-20240676,2024-02-16,West,Consumer,Furniture,Furnishings,8,0.0,2705.06,605.06
+ORD-20240677,2024-08-20,West,Consumer,Furniture,Tables,9,0.4,669.75,-183.38
+ORD-20240678,2024-10-31,Central,Home Office,Furniture,Tables,5,0.4,520.96,-138.81
+ORD-20240679,2025-06-09,East,Consumer,Office Supplies,Binders,7,0.2,425.38,43.6
+ORD-20240680,2024-05-22,East,Corporate,Office Supplies,Paper,9,0.0,666.07,207.5
+ORD-20240681,2025-02-18,West,Home Office,Furniture,Chairs,6,0.1,2586.58,251.35
+ORD-20240682,2025-05-27,West,Home Office,Technology,Machines,5,0.2,1338.87,30.63
+ORD-20240683,2025-01-07,East,Home Office,Technology,Machines,2,0.0,969.88,167.73
+ORD-20240684,2025-07-19,Central,Consumer,Office Supplies,Binders,9,0.3,206.15,5.44
+ORD-20240685,2024-09-15,East,Home Office,Technology,Accessories,2,0.1,247.07,42.69
+ORD-20240686,2025-10-17,Central,Corporate,Technology,Accessories,3,0.0,1326.3,342.04
+ORD-20240687,2025-04-15,West,Home Office,Technology,Phones,3,0.0,818.85,204.13
+ORD-20240688,2024-01-12,Central,Corporate,Technology,Machines,1,0.3,104.52,-3.62
+ORD-20240689,2024-11-25,Central,Consumer,Office Supplies,Appliances,6,0.0,465.78,104.37
+ORD-20240690,2024-12-23,South,Home Office,Office Supplies,Paper,2,0.2,57.79,4.04
+ORD-20240691,2025-02-11,South,Consumer,Office Supplies,Binders,1,0.5,29.51,-9.71
+ORD-20240692,2025-10-29,West,Consumer,Office Supplies,Art,2,0.0,202.35,38.33
+ORD-20240693,2025-01-07,Central,Consumer,Technology,Phones,5,0.2,1367.8,97.43
+ORD-20240694,2024-01-08,West,Consumer,Furniture,Furnishings,3,0.0,1035.7,223.95
+ORD-20240695,2024-05-01,Central,Consumer,Office Supplies,Art,3,0.0,232.16,47.12
+ORD-20240696,2024-12-13,Central,Home Office,Office Supplies,Storage,5,0.4,207.43,-23.43
+ORD-20240697,2025-11-06,Central,Home Office,Technology,Accessories,4,0.4,763.8,-62.99
+ORD-20240698,2024-03-30,West,Consumer,Office Supplies,Binders,2,0.2,145.61,12.76
+ORD-20240699,2025-10-09,West,Consumer,Office Supplies,Art,9,0.2,786.31,52.44
+ORD-20240700,2025-11-28,East,Consumer,Technology,Machines,2,0.2,541.38,-9.22
+ORD-20240701,2024-11-11,Central,Home Office,Office Supplies,Binders,9,0.2,410.35,64.98
+ORD-20240702,2024-06-26,Central,Consumer,Office Supplies,Appliances,1,0.2,94.52,11.61
+ORD-20240703,2025-06-23,Central,Home Office,Furniture,Chairs,6,0.2,1964.83,13.78
+ORD-20240704,2024-02-10,West,Corporate,Technology,Phones,1,0.0,100.04,21.53
+ORD-20240705,2025-12-04,West,Consumer,Furniture,Furnishings,5,0.0,2424.14,526.43
+ORD-20240706,2025-05-16,Central,Consumer,Furniture,Furnishings,5,0.2,277.22,7.37
+ORD-20240707,2024-05-24,Central,Home Office,Office Supplies,Binders,2,0.2,137.35,19.54
+ORD-20240708,2024-07-19,Central,Consumer,Technology,Machines,1,0.1,338.35,39.84
+ORD-20240709,2025-12-24,South,Home Office,Technology,Copiers,9,0.0,2369.46,804.93
+ORD-20240710,2025-04-05,Central,Consumer,Technology,Accessories,5,0.2,570.97,48.0
+ORD-20240711,2025-07-11,Central,Corporate,Office Supplies,Binders,7,0.3,122.35,-5.53
+ORD-20240712,2025-06-30,West,Consumer,Office Supplies,Storage,4,0.3,177.42,-4.97
+ORD-20240713,2024-09-09,East,Consumer,Office Supplies,Paper,2,0.2,38.55,1.29
+ORD-20240714,2025-01-24,East,Home Office,Furniture,Tables,3,0.0,246.43,23.55
+ORD-20240715,2025-08-16,West,Corporate,Technology,Machines,3,0.0,1378.26,252.48
+ORD-20240716,2024-09-12,East,Home Office,Technology,Copiers,5,0.0,2251.2,790.52
+ORD-20240717,2025-12-09,West,Home Office,Furniture,Chairs,2,0.0,899.29,163.35
+ORD-20240718,2025-03-25,East,Consumer,Furniture,Bookcases,7,0.0,759.24,98.99
+ORD-20240719,2024-01-10,Central,Consumer,Technology,Copiers,6,0.0,1358.36,475.25
+ORD-20240720,2024-08-29,Central,Consumer,Office Supplies,Storage,2,0.1,215.07,24.51
+ORD-20240721,2024-09-07,West,Home Office,Technology,Copiers,6,0.2,1102.66,198.24
+ORD-20240722,2024-01-05,West,Consumer,Furniture,Furnishings,5,0.0,1182.13,266.42
+ORD-20240723,2024-04-28,West,Corporate,Office Supplies,Binders,9,0.2,802.62,98.4
+ORD-20240724,2025-01-08,Central,Consumer,Furniture,Bookcases,4,0.2,291.13,-17.62
+ORD-20240725,2024-03-05,South,Corporate,Furniture,Tables,4,0.2,416.1,-52.16
+ORD-20240726,2024-05-25,East,Corporate,Office Supplies,Paper,3,0.0,266.62,74.48
+ORD-20240727,2024-08-11,West,Corporate,Office Supplies,Art,7,0.0,228.32,56.67
+ORD-20240728,2024-08-26,South,Corporate,Furniture,Bookcases,1,0.0,448.44,51.84
+ORD-20240729,2024-06-25,South,Home Office,Furniture,Chairs,2,0.2,131.8,7.09
+ORD-20240730,2024-10-08,South,Consumer,Office Supplies,Paper,1,0.3,83.03,3.1
+ORD-20240731,2024-03-03,Central,Home Office,Office Supplies,Art,8,0.2,732.81,57.33
+ORD-20240732,2024-08-04,South,Consumer,Furniture,Furnishings,9,0.0,877.17,188.1
+ORD-20240733,2025-11-19,South,Consumer,Office Supplies,Paper,4,0.0,403.14,138.7
+ORD-20240734,2025-04-05,Central,Consumer,Furniture,Tables,3,0.2,965.47,-78.64
+ORD-20240735,2025-09-01,West,Consumer,Furniture,Bookcases,1,0.0,451.0,46.79
+ORD-20240736,2024-04-14,Central,Corporate,Furniture,Chairs,5,0.3,339.93,-16.38
+ORD-20240737,2024-04-08,East,Consumer,Office Supplies,Appliances,8,0.3,196.75,-13.91
+ORD-20240738,2025-05-25,South,Consumer,Technology,Phones,4,0.0,1479.85,335.93
+ORD-20240739,2025-01-19,West,Consumer,Office Supplies,Binders,8,0.3,132.6,12.59
+ORD-20240740,2025-02-08,South,Corporate,Office Supplies,Appliances,7,0.0,541.57,123.25
+ORD-20240741,2025-06-01,East,Consumer,Office Supplies,Paper,9,0.3,438.27,24.69
+ORD-20240742,2025-04-20,East,Corporate,Furniture,Chairs,2,0.0,632.29,115.33
+ORD-20240743,2025-12-09,West,Home Office,Technology,Machines,5,0.3,955.04,-69.77
+ORD-20240744,2025-10-06,Central,Home Office,Furniture,Chairs,7,0.3,1649.05,-116.47
+ORD-20240745,2025-03-12,South,Consumer,Office Supplies,Appliances,8,0.2,408.17,20.29
+ORD-20240746,2024-01-23,South,Consumer,Furniture,Bookcases,2,0.0,888.56,92.22
+ORD-20240747,2025-07-18,West,Corporate,Office Supplies,Appliances,7,0.0,430.41,79.47
+ORD-20240748,2025-11-07,Central,Consumer,Office Supplies,Paper,4,0.1,63.26,4.87
+ORD-20240749,2025-12-14,Central,Consumer,Furniture,Tables,9,0.3,1121.69,-194.69
+ORD-20240750,2025-04-02,West,Corporate,Office Supplies,Art,4,0.0,327.41,82.66
+ORD-20240751,2024-03-23,Central,Corporate,Technology,Copiers,8,0.0,3936.15,1385.3
+ORD-20240752,2024-05-24,West,Corporate,Office Supplies,Binders,2,0.0,32.89,27.81
+ORD-20240753,2024-03-25,South,Consumer,Technology,Machines,9,0.0,4419.88,801.22
+ORD-20240754,2024-03-18,Central,Consumer,Office Supplies,Storage,1,0.3,76.74,-1.41
+ORD-20240755,2025-04-01,East,Corporate,Office Supplies,Storage,4,0.0,308.91,53.19
+ORD-20240756,2024-01-01,East,Consumer,Office Supplies,Paper,6,0.0,147.66,47.9
+ORD-20240757,2024-02-20,East,Corporate,Furniture,Bookcases,7,0.0,1685.31,200.18
+ORD-20240758,2025-11-15,South,Corporate,Technology,Phones,7,0.0,2453.07,588.18
+ORD-20240759,2025-12-17,West,Corporate,Technology,Machines,7,0.3,1366.4,-99.65
+ORD-20240760,2025-03-21,East,Consumer,Technology,Machines,2,0.1,358.86,31.87
+ORD-20240761,2025-03-24,West,Corporate,Office Supplies,Art,7,0.3,91.46,7.81
+ORD-20240762,2025-05-02,South,Consumer,Office Supplies,Storage,7,0.2,729.61,18.63
+ORD-20240763,2024-02-03,East,Corporate,Furniture,Bookcases,6,0.3,1739.58,-235.16
+ORD-20240764,2024-12-13,Central,Consumer,Technology,Machines,1,0.2,208.68,-11.95
+ORD-20240765,2024-04-04,Central,Corporate,Technology,Machines,1,0.4,66.1,-18.51
+ORD-20240766,2024-03-12,West,Home Office,Office Supplies,Appliances,5,0.0,414.08,86.67
+ORD-20240767,2025-07-04,East,Consumer,Furniture,Bookcases,8,0.0,3582.03,433.52
+ORD-20240768,2024-06-02,South,Corporate,Technology,Copiers,3,0.1,1665.59,443.19
+ORD-20240769,2024-09-06,East,Consumer,Technology,Accessories,1,0.0,243.58,54.72
+ORD-20240770,2025-11-04,South,Corporate,Office Supplies,Storage,1,0.1,61.22,3.21
+ORD-20240771,2025-03-13,East,Consumer,Office Supplies,Storage,6,0.2,609.35,13.52
+ORD-20240772,2024-04-27,Central,Consumer,Office Supplies,Paper,8,0.0,834.49,268.17
+ORD-20240773,2024-11-01,Central,Corporate,Furniture,Tables,4,0.0,743.08,69.48
+ORD-20240774,2024-09-24,West,Corporate,Furniture,Furnishings,2,0.0,954.12,203.54
+ORD-20240775,2024-02-23,East,Consumer,Furniture,Bookcases,2,0.2,628.47,-23.65
+ORD-20240776,2024-08-23,West,Corporate,Technology,Machines,6,0.2,2260.11,22.49
+ORD-20240777,2025-01-23,East,Consumer,Technology,Accessories,2,0.0,432.88,106.01
+ORD-20240778,2025-02-04,East,Consumer,Technology,Machines,3,0.1,749.6,62.14
+ORD-20240779,2025-09-15,East,Corporate,Office Supplies,Art,2,0.0,226.1,63.52
+ORD-20240780,2024-10-29,West,Home Office,Technology,Copiers,8,0.2,2420.48,438.43
+ORD-20240781,2024-07-25,Central,Consumer,Technology,Accessories,3,0.2,216.14,0.21
+ORD-20240782,2024-08-16,East,Consumer,Technology,Phones,3,0.1,768.3,124.83
+ORD-20240783,2025-07-31,East,Corporate,Furniture,Chairs,4,0.0,639.89,118.13
+ORD-20240784,2024-03-15,Central,Home Office,Technology,Machines,4,0.2,1164.71,15.12
+ORD-20240785,2025-03-10,South,Consumer,Technology,Accessories,3,0.0,1446.16,395.4
+ORD-20240786,2024-04-12,Central,Consumer,Office Supplies,Storage,6,0.0,323.14,57.96
+ORD-20240787,2025-02-25,West,Consumer,Office Supplies,Art,8,0.1,217.09,28.92
+ORD-20240788,2025-12-04,West,Corporate,Office Supplies,Paper,9,0.2,605.7,95.33
+ORD-20240789,2024-11-01,South,Consumer,Furniture,Chairs,3,0.0,718.42,114.79
+ORD-20240790,2024-04-07,South,Consumer,Technology,Machines,6,0.3,1706.12,-123.66
+ORD-20240791,2024-11-30,East,Corporate,Technology,Phones,5,0.2,970.23,71.4
+ORD-20240792,2025-03-10,East,Home Office,Furniture,Furnishings,6,0.2,1562.39,75.68
+ORD-20240793,2025-03-22,East,Home Office,Technology,Phones,7,0.0,1976.51,458.37
+ORD-20240794,2024-11-03,Central,Home Office,Office Supplies,Paper,1,0.4,48.94,-0.71
+ORD-20240795,2024-09-05,West,Corporate,Furniture,Chairs,1,0.3,120.44,-11.99
+ORD-20240796,2024-06-14,West,Consumer,Technology,Accessories,3,0.2,924.45,80.58
+ORD-20240797,2025-04-25,East,Consumer,Office Supplies,Binders,2,0.0,221.24,53.18
+ORD-20240798,2024-11-30,South,Corporate,Technology,Accessories,6,0.1,1916.29,334.81
+ORD-20240799,2025-06-25,Central,Consumer,Office Supplies,Paper,1,0.5,31.33,-3.09
+ORD-20240800,2024-04-15,West,Consumer,Office Supplies,Appliances,5,0.1,213.97,21.81
